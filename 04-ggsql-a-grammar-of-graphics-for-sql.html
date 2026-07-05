@@ -29,6 +29,8 @@
   }
   .nav a:hover { color:var(--text); background:var(--card); }
   .nav a.active { color:#fff; background:var(--accent); border-color:var(--accent); }
+  .nav a.nav-home { color:var(--green); border-color:var(--border2); font-weight:600; }
+  .nav a.nav-home:hover { background:rgba(2,226,172,.08); color:var(--green); }
   .container { max-width:920px; margin:0 auto; padding:0 20px 80px; }
   .hero { padding:64px 0 40px; border-bottom:1px solid var(--border); }
   .hero .kicker { color:var(--green); font-weight:600; letter-spacing:.12em;
@@ -88,6 +90,7 @@
 </head>
 <body>
   <nav class="nav">
+    <a class="nav-home" href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a>
 <a href="#sec-0" data-target="sec-0">01 / What is ggsql?</a>
 <a href="#sec-1" data-target="sec-1">02 / Try it out</a>
 <a href="#sec-2" data-target="sec-2">03 / Why a new tool</a>
@@ -193,7 +196,10 @@
       <h2>Key Takeaways</h2>
       <ul><li>ggsql brings the Grammar of Graphics into SQL, letting you plot directly from queries instead of exporting to R or Python.</li><li>It ships as a DuckDB community extension where a VISUALISE block is appended to a normal SELECT statement.</li><li>The runtime splits work cleanly: the database executes the SELECT, ggsql builds the visualization from the results.</li><li>The design deliberately avoids rigid chart functions (like miniplot) and closed-source point-and-click BI tools, betting on code as the way to express charts.</li><li>SQL and the grammar of graphics share deep traits: both declarative, compositional from a small core, and portable across backends.</li><li>The Minard Napoleon chart shows how plots build up incrementally from a one-line path to projected, labeled maps via the spatial extension.</li><li>It runs as a standalone, sandboxed executable with broad integrations (CLI, Jupyter, VS Code/Positron, Wasm) and early LLM-assistance support; still alpha, try it on ggsql.org.</li></ul>
     </section>
-    <footer>Recap generated from the talk transcript and extracted slides · DuckCon #7</footer>
+    <footer>
+      <a href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a><br><br>
+      Recap generated from the talk transcript and extracted slides · DuckCon #7
+    </footer>
   </div>
   <div class="lightbox" id="lightbox"><img src="" alt="zoom"></div>
 <script>

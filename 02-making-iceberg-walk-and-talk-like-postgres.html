@@ -29,6 +29,8 @@
   }
   .nav a:hover { color:var(--text); background:var(--card); }
   .nav a.active { color:#fff; background:var(--accent); border-color:var(--accent); }
+  .nav a.nav-home { color:var(--green); border-color:var(--border2); font-weight:600; }
+  .nav a.nav-home:hover { background:rgba(2,226,172,.08); color:var(--green); }
   .container { max-width:920px; margin:0 auto; padding:0 20px 80px; }
   .hero { padding:64px 0 40px; border-bottom:1px solid var(--border); }
   .hero .kicker { color:var(--green); font-weight:600; letter-spacing:.12em;
@@ -88,6 +90,7 @@
 </head>
 <body>
   <nav class="nav">
+    <a class="nav-home" href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a>
 <a href="#sec-0" data-target="sec-0">01 / Intro</a>
 <a href="#sec-1" data-target="sec-1">02 / What it is</a>
 <a href="#sec-2" data-target="sec-2">03 / How queries work</a>
@@ -157,7 +160,10 @@
       <h2>Key Takeaways</h2>
       <ul><li>pg_lake makes Apache Iceberg feel like a native Postgres table format, backed by object storage for effectively bottomless capacity.</li><li>Analytical queries against Iceberg tables are delegated to DuckDB, which scans Parquet and handles aggregations.</li><li>A single shared PG Duck server side car runs DuckDB for all Postgres processes, avoiding per-process memory and thread-pool overhead.</li><li>Iceberg was re-implemented from scratch in C so that writes commit atomically alongside Postgres changes via the in-Postgres catalog.</li><li>Cross-format atomic transactions enable simple, reliable pipelines: fast Postgres inserts plus a cron job that moves data into Iceberg every 10 seconds.</li><li>Postgres works as an Iceberg catalog for engines like Spark; a REST catalog is being added for engines such as DuckDB, with sync to/from Polaris via triggers.</li><li>pg_lake is open source (Snowflake-Labs/pg_lake) and has an open Duck Lake pull request for the community to try.</li></ul>
     </section>
-    <footer>Recap generated from the talk transcript and extracted slides · DuckCon #7</footer>
+    <footer>
+      <a href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a><br><br>
+      Recap generated from the talk transcript and extracted slides · DuckCon #7
+    </footer>
   </div>
   <div class="lightbox" id="lightbox"><img src="" alt="zoom"></div>
 <script>

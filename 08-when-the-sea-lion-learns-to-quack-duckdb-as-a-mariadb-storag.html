@@ -29,6 +29,8 @@
   }
   .nav a:hover { color:var(--text); background:var(--card); }
   .nav a.active { color:#fff; background:var(--accent); border-color:var(--accent); }
+  .nav a.nav-home { color:var(--green); border-color:var(--border2); font-weight:600; }
+  .nav a.nav-home:hover { background:rgba(2,226,172,.08); color:var(--green); }
   .container { max-width:920px; margin:0 auto; padding:0 20px 80px; }
   .hero { padding:64px 0 40px; border-bottom:1px solid var(--border); }
   .hero .kicker { color:var(--green); font-weight:600; letter-spacing:.12em;
@@ -88,6 +90,7 @@
 </head>
 <body>
   <nav class="nav">
+    <a class="nav-home" href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a>
 <a href="#sec-0" data-target="sec-0">01 / The Goal</a>
 <a href="#sec-1" data-target="sec-1">02 / The Pool: OLAP in MariaDB Today</a>
 <a href="#sec-2" data-target="sec-2">03 / Architecture of the Smart Engine</a>
@@ -193,7 +196,10 @@
       <h2>Key Takeaways</h2>
       <ul><li>The project embeds DuckDB directly inside MariaDB as a &#x27;smart&#x27; storage engine, keeping OLAP execution in-process instead of behind a network hop like ColumnStore or Exasol.</li><li>MariaDB retains protocol, parsing, metadata, and ACL; DuckDB owns columnar storage, vectorized execution, and parts of MVCC.</li><li>Full-query pushdown via a select handler, plus cross-engine joins through custom replacement scans that loop back into MariaDB (mirroring pg_duckdb).</li><li>A persistent in-process DuckDB with a warm buffer pool beats the per-query cold-starting CLI: 1.33x on TPC-H SF1000 and strong hot-run ClickBench numbers.</li><li>Benchmarks come with honest caveats: single runs, disabled dictionary encoding inflating on-disk size, and ClickBench&#x27;s read-write CLI mode distorting concurrency results.</li><li>Embedding alone is not enough: MariaDB&#x27;s Bison parser rejects DuckDB-native syntax, so a new plugin intercepts queries early to unlock EXCLUDE, QUALIFY, PIVOT, and DuckDB extensions.</li><li>The engine is already merged into MariaDB LTS branches (11.4, 11.8, 12.3, 13.x) under GPL v2, with packaged releases due end of July.</li></ul>
     </section>
-    <footer>Recap generated from the talk transcript and extracted slides · DuckCon #7</footer>
+    <footer>
+      <a href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a><br><br>
+      Recap generated from the talk transcript and extracted slides · DuckCon #7
+    </footer>
   </div>
   <div class="lightbox" id="lightbox"><img src="" alt="zoom"></div>
 <script>

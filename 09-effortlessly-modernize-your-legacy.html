@@ -29,6 +29,8 @@
   }
   .nav a:hover { color:var(--text); background:var(--card); }
   .nav a.active { color:#fff; background:var(--accent); border-color:var(--accent); }
+  .nav a.nav-home { color:var(--green); border-color:var(--border2); font-weight:600; }
+  .nav a.nav-home:hover { background:rgba(2,226,172,.08); color:var(--green); }
   .container { max-width:920px; margin:0 auto; padding:0 20px 80px; }
   .hero { padding:64px 0 40px; border-bottom:1px solid var(--border); }
   .hero .kicker { color:var(--green); font-weight:600; letter-spacing:.12em;
@@ -88,6 +90,7 @@
 </head>
 <body>
   <nav class="nav">
+    <a class="nav-home" href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a>
 <a href="#sec-0" data-target="sec-0">01 / The Enterprise Pirate</a>
 <a href="#sec-1" data-target="sec-1">02 / Do We Even Need Distribution?</a>
 <a href="#sec-2" data-target="sec-2">03 / Narrowing the Attack Surface</a>
@@ -166,7 +169,10 @@
       <h2>Key Takeaways</h2>
       <ul><li>Most enterprise analytics workloads fit on a single node: Merck&#x27;s median query scanned ~55 MB and its 99.9th percentile only ~35 GB.</li><li>You do not have to rewrite legacy PySpark by hand: SQLFrame reproduces the PySpark DataFrame API and emits DuckDB SQL via SQLGlot.</li><li>Scope the migration; targeting standardized transformations and pathologically expensive Spark jobs yields fast, high-confidence wins.</li><li>A platform-vs-data-team separation of concerns lets engineers keep their code while the platform owns DuckDB config and S3/COPY plumbing.</li><li>Real gains at Merck: ~75% less weekly compute on SAP transforms and a 7h -&gt; sub-1h drop on a heavy multi-dataset union job.</li><li>Moving to DuckDB simplifies the stack: no clusters, just NVMe-backed EC2 instances with spill-to-disk.</li><li>For production durability, layer DuckLake or Iceberg on top to inherit their fail-safes.</li></ul>
     </section>
-    <footer>Recap generated from the talk transcript and extracted slides · DuckCon #7</footer>
+    <footer>
+      <a href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a><br><br>
+      Recap generated from the talk transcript and extracted slides · DuckCon #7
+    </footer>
   </div>
   <div class="lightbox" id="lightbox"><img src="" alt="zoom"></div>
 <script>

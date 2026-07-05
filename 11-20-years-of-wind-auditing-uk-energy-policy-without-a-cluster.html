@@ -29,6 +29,8 @@
   }
   .nav a:hover { color:var(--text); background:var(--card); }
   .nav a.active { color:#fff; background:var(--accent); border-color:var(--accent); }
+  .nav a.nav-home { color:var(--green); border-color:var(--border2); font-weight:600; }
+  .nav a.nav-home:hover { background:rgba(2,226,172,.08); color:var(--green); }
   .container { max-width:920px; margin:0 auto; padding:0 20px 80px; }
   .hero { padding:64px 0 40px; border-bottom:1px solid var(--border); }
   .hero .kicker { color:var(--green); font-weight:600; letter-spacing:.12em;
@@ -88,6 +90,7 @@
 </head>
 <body>
   <nav class="nav">
+    <a class="nav-home" href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a>
 <a href="#sec-0" data-target="sec-0">01 / The Project</a>
 <a href="#sec-1" data-target="sec-1">02 / The Question</a>
 <a href="#sec-2" data-target="sec-2">03 / The Data</a>
@@ -184,7 +187,10 @@
       <h2>Key Takeaways</h2>
       <ul><li>A single laptop running DuckDB now handles work that in 2001 needed a £500M Oracle warehouse and 50 man-months, collapsing it to about 50 man-hours.</li><li>Strict data contracts at ingest plus a Parquet-backed medallion architecture (Bronze views, Silver tables, Gold views) keep a solo project trustworthy and cloud-portable.</li><li>Modeling transformations as functions from DuckDB relation to relation makes logic composable and unit-testable while retaining query optimization and predicate push-down.</li><li>Gherkin-based, test-driven development enabled confident incremental delivery of each new insight, where an earlier PySpark approach failed to scale.</li><li>The audit surfaced concrete findings: the 12 Sep 2024 Dunkelflaute drove gas above 70% of UK electricity and a 10X price spike, with wind curtailed around the event.</li><li>Calendar heatmaps let the same pipeline zoom from a single event to macro patterns of Dunkelflaute hours across a multi-year dataset.</li><li>The real value of in-process analytics is organizational: data teams become innovation engines aligned to business value streams instead of managing infrastructure.</li></ul>
     </section>
-    <footer>Recap generated from the talk transcript and extracted slides · DuckCon #7</footer>
+    <footer>
+      <a href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a><br><br>
+      Recap generated from the talk transcript and extracted slides · DuckCon #7
+    </footer>
   </div>
   <div class="lightbox" id="lightbox"><img src="" alt="zoom"></div>
 <script>

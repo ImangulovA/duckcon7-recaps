@@ -29,6 +29,8 @@
   }
   .nav a:hover { color:var(--text); background:var(--card); }
   .nav a.active { color:#fff; background:var(--accent); border-color:var(--accent); }
+  .nav a.nav-home { color:var(--green); border-color:var(--border2); font-weight:600; }
+  .nav a.nav-home:hover { background:rgba(2,226,172,.08); color:var(--green); }
   .container { max-width:920px; margin:0 auto; padding:0 20px 80px; }
   .hero { padding:64px 0 40px; border-bottom:1px solid var(--border); }
   .hero .kicker { color:var(--green); font-weight:600; letter-spacing:.12em;
@@ -88,6 +90,7 @@
 </head>
 <body>
   <nav class="nav">
+    <a class="nav-home" href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a>
 <a href="#sec-0" data-target="sec-0">01 / Context</a>
 <a href="#sec-1" data-target="sec-1">02 / Problem</a>
 <a href="#sec-2" data-target="sec-2">03 / Decision</a>
@@ -166,7 +169,10 @@
       <h2>Key Takeaways</h2>
       <ul><li>Spotify added agentic, natural-language access to user listening history by exposing a SQL layer with DuckDB on top of its existing user behavior platform.</li><li>DuckDB was chosen to build on top of existing infrastructure rather than re-architect, running in-process inside Java gRPC services.</li><li>The data path is Protobuf to Apache Arrow vectors into DuckDB and back to Arrow, with a stateless, fully in-memory Kubernetes deployment.</li><li>Workloads are extremely varied: time ranges from days to a lifetime, response sizes from tens of MB (P50) to ~1 GB (tail), amplified by heavy per-user data skew.</li><li>Memory management was the dominant engineering challenge; Arrow buffer reuse and per-schema pre-allocation were key, and joins reintroduced memory pressure.</li><li>Joins (e.g. enriching streams with catalog metadata) proved essential and were enabled by hooking an existing distributed join service into DuckDB in process.</li><li>Beyond agents, the SQL layer democratized data access for data scientists, and bundling jemalloc in DuckDB Java cut average memory footprint by nearly 40%.</li></ul>
     </section>
-    <footer>Recap generated from the talk transcript and extracted slides · DuckCon #7</footer>
+    <footer>
+      <a href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a><br><br>
+      Recap generated from the talk transcript and extracted slides · DuckCon #7
+    </footer>
   </div>
   <div class="lightbox" id="lightbox"><img src="" alt="zoom"></div>
 <script>

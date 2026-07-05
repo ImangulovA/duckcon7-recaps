@@ -29,6 +29,8 @@
   }
   .nav a:hover { color:var(--text); background:var(--card); }
   .nav a.active { color:#fff; background:var(--accent); border-color:var(--accent); }
+  .nav a.nav-home { color:var(--green); border-color:var(--border2); font-weight:600; }
+  .nav a.nav-home:hover { background:rgba(2,226,172,.08); color:var(--green); }
   .container { max-width:920px; margin:0 auto; padding:0 20px 80px; }
   .hero { padding:64px 0 40px; border-bottom:1px solid var(--border); }
   .hero .kicker { color:var(--green); font-weight:600; letter-spacing:.12em;
@@ -88,6 +90,7 @@
 </head>
 <body>
   <nav class="nav">
+    <a class="nav-home" href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a>
 <a href="#sec-0" data-target="sec-0">01 / Motivation</a>
 <a href="#sec-1" data-target="sec-1">02 / The biology</a>
 <a href="#sec-2" data-target="sec-2">03 / The problem</a>
@@ -175,7 +178,10 @@
       <h2>Key Takeaways</h2>
       <ul><li>Antimicrobial resistance is projected to become the leading cause of death by 2050, making phage therapy a critical research frontier.</li><li>Phage genomes must be analyzed safely before therapeutic use, but their data lives in messy, inconsistent, semi-structured files.</li><li>Synphage turns a slow, fragile, file-based pipeline into a fast, reliable phage genome analytics tool powered by DuckDB.</li><li>DuckDB shifts the unit of work from single files to folders/databases, replacing brittle Python loops with set-based joins.</li><li>Wildcard reads, JSON schema inference, macros, and COLUMNS expressions remove human-in-the-loop toil and boost readability.</li><li>A single portable binary delivers reproducibility from laptop to HPC and guards against academic &#x27;support decay&#x27;.</li><li>Faster pipelines directly translate into more publications, discoveries, and funding for scientists.</li></ul>
     </section>
-    <footer>Recap generated from the talk transcript and extracted slides · DuckCon #7</footer>
+    <footer>
+      <a href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a><br><br>
+      Recap generated from the talk transcript and extracted slides · DuckCon #7
+    </footer>
   </div>
   <div class="lightbox" id="lightbox"><img src="" alt="zoom"></div>
 <script>

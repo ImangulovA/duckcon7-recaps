@@ -29,6 +29,8 @@
   }
   .nav a:hover { color:var(--text); background:var(--card); }
   .nav a.active { color:#fff; background:var(--accent); border-color:var(--accent); }
+  .nav a.nav-home { color:var(--green); border-color:var(--border2); font-weight:600; }
+  .nav a.nav-home:hover { background:rgba(2,226,172,.08); color:var(--green); }
   .container { max-width:920px; margin:0 auto; padding:0 20px 80px; }
   .hero { padding:64px 0 40px; border-bottom:1px solid var(--border); }
   .hero .kicker { color:var(--green); font-weight:600; letter-spacing:.12em;
@@ -88,6 +90,7 @@
 </head>
 <body>
   <nav class="nav">
+    <a class="nav-home" href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a>
 <a href="#sec-0" data-target="sec-0">01 / The search-first instinct</a>
 <a href="#sec-1" data-target="sec-1">02 / The missing primitive</a>
 <a href="#sec-2" data-target="sec-2">03 / Search on top of the lake</a>
@@ -184,7 +187,10 @@
       <h2>Key Takeaways</h2>
       <ul><li>Every modern coding and data agent searches first: schema-agnostic retrieval is the missing primitive for data agents that otherwise only do text-to-SQL.</li><li>Altertable extended DuckLake with ducklake_search to add full-text and semantic search directly on the lakehouse, eliminating the DB-to-search-engine sync pipeline.</li><li>Full-text search uses an inverted index (Tantivy); semantic search uses vector embeddings in an HNSW graph for kNN retrieval.</li><li>The extension reuses open source (DuckLake, Tantivy, hnsw-rs, turboquant, model2vec-rs) and builds &#x27;extensions on an extension&#x27;.</li><li>SQL is the interface: CREATE INDEX ... USING FTS/SEM, a @@ full-text operator, a semantic operator, a virtual score column, and searching across all columns with *.</li><li>Indices live next to the parquet files so they inherit DuckLake&#x27;s snapshotting and time-travel; queries are rewritten into plain SQL that returns row IDs and scores.</li><li>Core philosophy: it&#x27;s all just SQL, and pipelines should be avoided wherever possible.</li></ul>
     </section>
-    <footer>Recap generated from the talk transcript and extracted slides · DuckCon #7</footer>
+    <footer>
+      <a href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a><br><br>
+      Recap generated from the talk transcript and extracted slides · DuckCon #7
+    </footer>
   </div>
   <div class="lightbox" id="lightbox"><img src="" alt="zoom"></div>
 <script>

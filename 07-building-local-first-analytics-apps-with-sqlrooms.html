@@ -29,6 +29,8 @@
   }
   .nav a:hover { color:var(--text); background:var(--card); }
   .nav a.active { color:#fff; background:var(--accent); border-color:var(--accent); }
+  .nav a.nav-home { color:var(--green); border-color:var(--border2); font-weight:600; }
+  .nav a.nav-home:hover { background:rgba(2,226,172,.08); color:var(--green); }
   .container { max-width:920px; margin:0 auto; padding:0 20px 80px; }
   .hero { padding:64px 0 40px; border-bottom:1px solid var(--border); }
   .hero .kicker { color:var(--green); font-weight:600; letter-spacing:.12em;
@@ -88,6 +90,7 @@
 </head>
 <body>
   <nav class="nav">
+    <a class="nav-home" href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a>
 <a href="#sec-0" data-target="sec-0">01 / The idea</a>
 <a href="#sec-1" data-target="sec-1">02 / SQLRooms overview</a>
 <a href="#sec-2" data-target="sec-2">03 / DuckDB integration</a>
@@ -175,7 +178,10 @@
       <h2>Key Takeaways</h2>
       <ul><li>SQLRooms is an open-source React toolkit for building local-first, data-centric analytics apps on top of DuckDB, donated to the OpenJS Foundation and supported by Foursquare.</li><li>It treats DuckDB as an analytical runtime: one DuckDB file can hold both the data and the entire application state, making a whole workspace portable and shareable.</li><li>Connectors span DuckDB-WASM, MotherDuck, and native/embedded DuckDB, so apps can run fully in-browser or against a server.</li><li>The framework provides composable UI (panels, tabs, dashboard grid) and a pluggable artifact system: dashboards, pivot tables, notebooks, documents, SQL, Python, HTML apps, and more.</li><li>Privacy-preserving AI assistants can write SQL and generate insights locally without shipping your data to model providers.</li><li>An experimental uv-installable CLI (`sqlrooms ./my-project.db`) aims to make the tool usable without programming skills.</li><li>The vision: DuckDB-native apps that are lightweight, portable, local-first, inspectable, and reproducible, just like DuckDB itself.</li></ul>
     </section>
-    <footer>Recap generated from the talk transcript and extracted slides · DuckCon #7</footer>
+    <footer>
+      <a href="https://imangulova.github.io/duckcon7-recaps/">← To other recaps</a><br><br>
+      Recap generated from the talk transcript and extracted slides · DuckCon #7
+    </footer>
   </div>
   <div class="lightbox" id="lightbox"><img src="" alt="zoom"></div>
 <script>
