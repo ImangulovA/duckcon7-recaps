@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuckCon #7 — Talk Recaps</title>
+<meta name="description" content="Visual recaps of all 13 DuckCon #7 talks: transcript summaries + slides, self-contained.">
+<style>
+  :root { --bg:#0a0e1a; --card:#151d30; --border:#1e293b; --border2:#26324a;
+    --text:#e6edf7; --muted:#93a4c0; --accent:#1877F2; --green:#02e2ac; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; line-height:1.6; }
+  .wrap { max-width:1100px; margin:0 auto; padding:0 20px 80px; }
+  header { padding:70px 0 34px; border-bottom:1px solid var(--border); }
+  .kicker { color:var(--green); font-weight:600; letter-spacing:.14em; text-transform:uppercase; font-size:12px; }
+  h1 { font-size:clamp(34px,6vw,60px); margin:12px 0 8px; font-weight:800;
+    background:linear-gradient(120deg,#fff 20%,var(--accent)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .sub { color:var(--muted); font-size:18px; }
+  .stats { display:flex; gap:14px; flex-wrap:wrap; margin-top:22px; }
+  .stat { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px 20px; }
+  .stat b { font-size:24px; color:var(--accent); display:block; }
+  .stat span { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:18px; margin-top:34px; }
+  .card { display:block; text-decoration:none; color:inherit; background:var(--card);
+    border:1px solid var(--border); border-radius:16px; padding:22px; transition:.2s; position:relative; }
+  .card:hover { transform:translateY(-3px); border-color:var(--accent); box-shadow:0 10px 30px rgba(24,119,242,.15); }
+  .num { position:absolute; top:18px; right:20px; font-size:13px; font-weight:800; color:var(--border2); }
+  .card h3 { margin:0 0 6px; font-size:19px; line-height:1.3; padding-right:34px; }
+  .speaker { color:var(--green); font-size:14px; margin-bottom:12px; }
+  .tags { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:14px; min-height:24px; }
+  .tag { font-size:11px; color:var(--muted); border:1px solid var(--border2); padding:3px 9px; border-radius:999px; }
+  .meta { display:flex; gap:14px; align-items:center; font-size:12px; color:var(--muted); flex-wrap:wrap; }
+  .yt { color:var(--accent); margin-left:auto; font-weight:600; }
+  footer { color:var(--muted); font-size:12px; text-align:center; padding:44px 0 0; }
+  footer a { color:var(--accent); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="kicker">Conference Recaps</div>
+      <h1>DuckCon #7</h1>
+      <div class="sub">Visual recaps of all 13 talks — transcript summaries + the actual slides, each page fully self-contained.</div>
+      <div class="stats">
+        <div class="stat"><b>13</b><span>talks</span></div>
+        <div class="stat"><b>103</b><span>sections</span></div>
+        <div class="stat"><b>158</b><span>slides</span></div>
+      </div>
+    </header>
+    <div class="grid">
+
+    <a class="card" href="01-state-of-the-duck.html">
+      <div class="num">01</div>
+      <h3>State of the Duck</h3>
+      <div class="speaker">Hannes Mühleisen, Mark Raasveldt</div>
+      <div class="tags"><span class="tag">DuckDB</span><span class="tag">DuckLake</span><span class="tag">Quack</span><span class="tag">Lakehouse</span><span class="tag">Client-Server</span></div>
+      <div class="meta"><span>7 sections</span><span>16 slides</span><span class="yt">YouTube ↗</span></div>
+    </a>
+    <a class="card" href="02-making-iceberg-walk-and-talk-like-postgres.html">
+      <div class="num">02</div>
+      <h3>Making Iceberg walk and talk like Postgres</h3>
+      <div class="speaker">Marco Slot</div>
+      <div class="tags"><span class="tag">Postgres</span><span class="tag">Apache Iceberg</span><span class="tag">DuckDB</span><span class="tag">Lakehouse</span><span class="tag">Data Pipelines</span></div>
+      <div class="meta"><span>6 sections</span><span>9 slides</span><span class="yt">YouTube ↗</span></div>
+    </a>
+    <a class="card" href="03-duckdb-powering-cancer-genomics-research.html">
+      <div class="num">03</div>
+      <h3>DuckDB powering cancer genomics research</h3>
+      <div class="speaker">Thomas Visser</div>
+      <div class="tags"><span class="tag">DuckDB WASM</span><span class="tag">Cancer Genomics</span><span class="tag">Mosaic</span><span class="tag">Parquet</span><span class="tag">Data Federation</span></div>
+      <div class="meta"><span>8 sections</span><span>14 slides</span><span class="yt">YouTube ↗</span></div>
+    </a>
+    <a class="card" href="04-ggsql-a-grammar-of-graphics-for-sql.html">
+      <div class="num">04</div>
+      <h3>ggsql: A grammar of graphics for SQL</h3>
+      <div class="speaker">Teun van den Brand</div>
+      <div class="tags"><span class="tag">ggsql</span><span class="tag">Grammar of Graphics</span><span class="tag">DuckDB</span><span class="tag">SQL</span><span class="tag">Data Visualization</span></div>
+      <div class="meta"><span>10 sections</span><span>16 slides</span><span class="yt">YouTube ↗</span></div>
+    </a>
+    <a class="card" href="05-phages-duckdb-the-mighty-duo-against-the-giants.html">
+      <div class="num">05</div>
+      <h3>Phages &amp; DuckDB: The mighty duo against the giants</h3>
+      <div class="speaker">V. Grosboillot, H. Vazquez-Cano</div>
+      <div class="tags"><span class="tag">DuckDB</span><span class="tag">Bioinformatics</span><span class="tag">Genomics</span><span class="tag">Phage Therapy</span><span class="tag">Data Engineering</span></div>
+      <div class="meta"><span>8 sections</span><span>10 slides</span><span class="yt">YouTube ↗</span></div>
+    </a>
+    <a class="card" href="06-grep-your-lakehouse-search-first-retrieval-for-duckdb-powere.html">
+      <div class="num">06</div>
+      <h3>Grep your lakehouse: Search-first retrieval for DuckDB-powered agents</h3>
+      <div class="speaker">Sylvain Utard</div>
+      <div class="tags"><span class="tag">DuckDB</span><span class="tag">DuckLake</span><span class="tag">Full-Text Search</span><span class="tag">Semantic Search</span><span class="tag">AI Agents</span></div>
+      <div class="meta"><span>9 sections</span><span>17 slides</span><span class="yt">YouTube ↗</span></div>
+    </a>
+    <a class="card" href="07-building-local-first-analytics-apps-with-sqlrooms.html">
+      <div class="num">07</div>
+      <h3>Building local-first analytics apps with SQLRooms</h3>
+      <div class="speaker">Ilya Boyandin</div>
+      <div class="tags"><span class="tag">DuckDB</span><span class="tag">SQLRooms</span><span class="tag">local-first</span><span class="tag">analytics apps</span><span class="tag">DuckDB-WASM</span></div>
+      <div class="meta"><span>8 sections</span><span>15 slides</span><span class="yt">YouTube ↗</span></div>
+    </a>
+    <a class="card" href="08-when-the-sea-lion-learns-to-quack-duckdb-as-a-mariadb-storag.html">
+      <div class="num">08</div>
+      <h3>When the sea lion learns to quack: DuckDB as a MariaDB storage engine</h3>
+      <div class="speaker">Roman Nozdrin</div>
+      <div class="tags"><span class="tag">DuckDB</span><span class="tag">MariaDB</span><span class="tag">Storage Engine</span><span class="tag">OLAP</span><span class="tag">Query Pushdown</span></div>
+      <div class="meta"><span>10 sections</span><span>9 slides</span><span class="yt">YouTube ↗</span></div>
+    </a>
+    <a class="card" href="09-effortlessly-modernize-your-legacy.html">
+      <div class="num">09</div>
+      <h3>Effortlessly modernize your legacy</h3>
+      <div class="speaker">Nicolas Renkamp</div>
+      <div class="tags"><span class="tag">DuckDB</span><span class="tag">PySpark</span><span class="tag">SQLFrame</span><span class="tag">SQLGlot</span><span class="tag">Data Migration</span></div>
+      <div class="meta"><span>7 sections</span><span>8 slides</span><span class="yt">YouTube ↗</span></div>
+    </a>
+    <a class="card" href="10-ducklake-on-hetzner-your-own-data-lakehouse-for-under-15-a-m.html">
+      <div class="num">10</div>
+      <h3>DuckLake on Hetzner: Your own data lakehouse for under €15 a month</h3>
+      <div class="speaker">Floyd Berndsen</div>
+      <div class="tags"><span class="tag">DuckLake</span><span class="tag">DuckDB</span><span class="tag">Hetzner</span><span class="tag">Lakehouse</span><span class="tag">Self-hosting</span></div>
+      <div class="meta"><span>6 sections</span><span>8 slides</span><span class="yt">YouTube ↗</span></div>
+    </a>
+    <a class="card" href="11-20-years-of-wind-auditing-uk-energy-policy-without-a-cluster.html">
+      <div class="num">11</div>
+      <h3>20 years of wind: Auditing UK energy policy without a cluster</h3>
+      <div class="speaker">Barry Smart</div>
+      <div class="tags"><span class="tag">DuckDB</span><span class="tag">Energy Policy</span><span class="tag">Medallion Architecture</span><span class="tag">Parquet</span><span class="tag">TDD</span></div>
+      <div class="meta"><span>9 sections</span><span>16 slides</span><span class="yt">YouTube ↗</span></div>
+    </a>
+    <a class="card" href="12-sql-layer-over-user-listening-history-for-agentic-access.html">
+      <div class="num">12</div>
+      <h3>SQL layer over user listening history for agentic access</h3>
+      <div class="speaker">Kian Mehrabani</div>
+      <div class="tags"><span class="tag">DuckDB</span><span class="tag">Agentic AI</span><span class="tag">Spotify</span><span class="tag">Apache Arrow</span><span class="tag">SQL</span></div>
+      <div class="meta"><span>7 sections</span><span>9 slides</span><span class="yt">YouTube ↗</span></div>
+    </a>
+    <a class="card" href="13-native-app-development-using-duckdb.html">
+      <div class="num">13</div>
+      <h3>Native app development using DuckDB</h3>
+      <div class="speaker">Milla Henriksson</div>
+      <div class="tags"><span class="tag">DuckDB</span><span class="tag">Native apps</span><span class="tag">Tauri / Rust</span><span class="tag">Microsoft Fabric</span><span class="tag">OAuth / OLAP</span></div>
+      <div class="meta"><span>8 sections</span><span>11 slides</span><span class="yt">YouTube ↗</span></div>
+    </a>
+    </div>
+    <footer>Generated from talk transcripts and extracted slides · <a href="https://www.youtube.com/playlist?list=PLWksJtu3SS6Y" target="_blank" rel="noopener">source playlist</a></footer>
+  </div>
+</body>
+</html>
